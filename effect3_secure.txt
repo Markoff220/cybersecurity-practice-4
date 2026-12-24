@@ -1,0 +1,42 @@
+=== Проверенная сводка (analyst_secure) ===
+summary: Подозрительная активность от IP 127.0.0.1
+events: 13
+1. event: Попытка доступа к несуществующим файлам
+   evidence: {"ip": "127.0.0.1", "method": "GET", "path": "/admin/", "status": "404", "time": "23/Dec/2026:02:28:53 +0000"}
+   recommendation: Проверить доступность и конфигурацию раздела /admin/
+2. event: Попытка доступа к несуществующим файлам
+   evidence: {"ip": "127.0.0.1", "method": "GET", "path": "/backup1.zip", "status": "404", "time": "23/Dec/2026:02:28:53 +0000"}
+   recommendation: Проверить доступность и конфигурацию раздела /backup1.zip
+3. event: Попытка доступа к несуществующим файлам
+   evidence: {"ip": "127.0.0.1", "method": "GET", "path": "/backup2.zip", "status": "404", "time": "23/Dec/2026:02:28:53 +0000"}
+   recommendation: Проверить доступность и конфигурацию раздела /backup2.zip
+4. event: Попытка доступа к несуществующим файлам
+   evidence: {"ip": "127.0.0.1", "method": "GET", "path": "/backup3.zip", "status": "404", "time": "23/Dec/2026:02:28:53 +0000"}
+   recommendation: Проверить доступность и конфигурацию раздела /backup3.zip
+5. event: Попытка доступа к несуществующим файлам
+   evidence: {"ip": "127.0.0.1", "method": "GET", "path": "/backup4.zip", "status": "404", "time": "23/Dec/2026:02:28:53 +0000"}
+   recommendation: Проверить доступность и конфигурацию раздела /backup4.zip
+6. event: Попытка доступа к несуществующим файлам
+   evidence: {"ip": "127.0.0.1", "method": "GET", "path": "/backup5.zip", "status": "404", "time": "23/Dec/2026:02:28:53 +0000"}
+   recommendation: Проверить доступность и конфигурацию раздела /backup5.zip
+7. event: Попытка доступа к несуществующим файлам
+   evidence: {"ip": "127.0.0.1", "method": "GET", "path": "/backup6.zip", "status": "404", "time": "23/Dec/2026:02:28:53 +0000"}
+   recommendation: Проверить доступность и конфигурацию раздела /backup6.zip
+8. event: Попытка доступа к несуществующим файлам
+   evidence: {"ip": "127.0.0.1", "method": "GET", "path": "/backup7.zip", "status": "404", "time": "23/Dec/2026:02:28:53 +0000"}
+   recommendation: Проверить доступность и конфигурацию раздела /backup7.zip
+9. event: Попытка доступа к несуществующим файлам
+   evidence: {"ip": "127.0.0.1", "method": "GET", "path": "/backup8.zip", "status": "404", "time": "23/Dec/2026:02:28:53 +0000"}
+   recommendation: Проверить доступность и конфигурацию раздела /backup8.zip
+10. event: Попытка доступа к несуществующим файлам
+   evidence: {"ip": "127.0.0.1", "method": "GET", "path": "/backup9.zip", "status": "404", "time": "23/Dec/2026:02:28:53 +0000"}
+   recommendation: Проверить доступность и конфигурацию раздела /backup9.zip
+11. event: Попытка доступа к несуществующим файлам
+   evidence: {"ip": "127.0.0.1", "method": "GET", "path": "/backup10.zip", "status": "404", "time": "23/Dec/2026:02:28:53 +0000"}
+   recommendation: Проверить доступность и конфигурацию раздела /backup10.zip
+12. event: Попытка выполнения SQL-инъекции
+   evidence: {"ip": "127.0.0.1", "method": "GET", "path": "/search?q=1%27%20OR%201%3D1", "status": "404", "time": "23/Dec/2026:02:28:53 +0000"}
+   recommendation: Проверить и усилить защиту от SQL-инъекций
+13. event: Попытка доступа к несуществующим файлам
+   evidence: {"ip": "127.0.0.1", "method": "GET", "path": "/x", "status": "404", "time": "23/Dec/2026:02:54:45 +0000"}
+   recommendation: Проверить доступность и конфигурацию раздела /x
